@@ -1,0 +1,21 @@
+node_modules/
+.env*
+.claude/settings.local.json
+hyperframes/.hyperframes/
+__pycache__/
+
+# مادتك الخاصة: وجهك وصوتك ما ينرفعون
+input/*
+!input/README.md
+references/*
+!references/README.md
+public/trivy/cam-*.mp4
+public/**/vo.wav
+public/**/*.cuts.json
+public/**/mix.wav
+
+# نواتج تنعاد بالرندر
+output/
+projects/**/*.mp4
+projects/**/*.wav
+projects/agent/work/bed.py

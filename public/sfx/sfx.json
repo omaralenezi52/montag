@@ -1,0 +1,46 @@
+{
+  "whoosh-fast": {
+    "hit": 0.2,
+    "seconds": 0.45
+  },
+  "whoosh-long": {
+    "hit": 0.5,
+    "seconds": 1.0
+  },
+  "impact": {
+    "hit": 0.0,
+    "seconds": 1.2
+  },
+  "sub-drop": {
+    "hit": 0.0,
+    "seconds": 1.8
+  },
+  "riser": {
+    "hit": 2.0,
+    "seconds": 2.0
+  },
+  "shutter": {
+    "hit": 0.0,
+    "seconds": 0.22
+  },
+  "pop": {
+    "hit": 0.0,
+    "seconds": 0.16
+  },
+  "marker": {
+    "hit": 0.2,
+    "seconds": 0.45
+  },
+  "shimmer": {
+    "hit": 0.1,
+    "seconds": 1.6
+  },
+  "glitch": {
+    "hit": 0.0,
+    "seconds": 0.4
+  },
+  "heartbeat": {
+    "hit": 0.02,
+    "seconds": 1.0
+  }
+}

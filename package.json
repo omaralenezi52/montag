@@ -1,0 +1,44 @@
+{
+  "name": "montag-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "fx": "node tools/fx.mjs",
+    "luts": "node tools/make-luts.mjs",
+    "montage": "remotion render src/index.ts Montage output/final.mp4 --crf 16",
+    "intro": "hyperframes render hyperframes --output public/clips/intro.mp4",
+    "intro:preview": "hyperframes preview hyperframes",
+    "tiktok": "node tools/tiktok.mjs",
+    "master": "node tools/master.mjs",
+    "qc": "node tools/qc.mjs",
+    "sfx": "python tools/make-sfx.py",
+    "captions": "python tools/captions.py",
+    "voice": "python tools/voice.py"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@remotion/captions": "4.0.550",
+    "@remotion/cli": "4.0.550",
+    "@remotion/effects": "4.0.550",
+    "@remotion/google-fonts": "4.0.550",
+    "@remotion/media-utils": "4.0.550",
+    "@remotion/motion-blur": "4.0.550",
+    "@remotion/three": "4.0.550",
+    "@remotion/transitions": "4.0.550",
+    "gl-transitions": "3.7.0",
+    "gsap": "3.15.1",
+    "hyperframes": "0.10.46",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.550",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2"
+  },
+  "license": "MIT"
+}

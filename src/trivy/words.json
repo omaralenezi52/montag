@@ -1,0 +1,524 @@
+[
+{
+"text": "السلام",
+"start": 0.0,
+"end": 0.23,
+"first": true
+},
+{
+"text": "عليكم",
+"start": 0.23,
+"end": 0.63,
+"first": false
+},
+{
+"text": "أنا",
+"start": 0.63,
+"end": 0.863,
+"first": true
+},
+{
+"text": "عمر",
+"start": 0.863,
+"end": 1.183,
+"first": false
+},
+{
+"text": "ممكن",
+"start": 1.183,
+"end": 1.411,
+"first": true
+},
+{
+"text": "اليوم",
+"start": 1.411,
+"end": 1.671,
+"first": false
+},
+{
+"text": "مشروعك",
+"start": 1.671,
+"end": 2.151,
+"first": false
+},
+{
+"text": "صابته",
+"start": 2.151,
+"end": 2.431,
+"first": true
+},
+{
+"text": "ثغرة",
+"start": 2.431,
+"end": 2.791,
+"first": false
+},
+{
+"text": "وأنت",
+"start": 2.791,
+"end": 3.071,
+"first": true
+},
+{
+"text": "ما",
+"start": 3.071,
+"end": 3.251,
+"first": false
+},
+{
+"text": "تدري",
+"start": 3.251,
+"end": 3.651,
+"first": false
+},
+{
+"text": "والسبب",
+"start": 3.651,
+"end": 4.191,
+"first": true
+},
+{
+"text": "ما",
+"start": 4.191,
+"end": 4.291,
+"first": false
+},
+{
+"text": "هو",
+"start": 4.291,
+"end": 4.371,
+"first": false
+},
+{
+"text": "بالكود",
+"start": 4.371,
+"end": 4.691,
+"first": true
+},
+{
+"text": "عندك",
+"start": 4.691,
+"end": 5.071,
+"first": false
+},
+{
+"text": "السبب",
+"start": 5.071,
+"end": 5.394,
+"first": true
+},
+{
+"text": "بإصدار",
+"start": 5.394,
+"end": 5.794,
+"first": false
+},
+{
+"text": "المكتبة",
+"start": 5.794,
+"end": 6.214,
+"first": false
+},
+{
+"text": "اللي",
+"start": 6.214,
+"end": 6.474,
+"first": true
+},
+{
+"text": "أنت",
+"start": 6.474,
+"end": 6.654,
+"first": false
+},
+{
+"text": "إلى",
+"start": 6.654,
+"end": 6.874,
+"first": false
+},
+{
+"text": "الآن",
+"start": 6.874,
+"end": 7.054,
+"first": false
+},
+{
+"text": "جالس",
+"start": 7.054,
+"end": 7.274,
+"first": true
+},
+{
+"text": "قاعد",
+"start": 7.274,
+"end": 7.494,
+"first": false
+},
+{
+"text": "تستعمله",
+"start": 7.494,
+"end": 8.014,
+"first": false
+},
+{
+"text": "طبعاً",
+"start": 8.014,
+"end": 8.327,
+"first": true
+},
+{
+"text": "عشان",
+"start": 8.327,
+"end": 8.567,
+"first": false
+},
+{
+"text": "كذا",
+"start": 8.567,
+"end": 9.007,
+"first": false
+},
+{
+"text": "لازم",
+"start": 9.007,
+"end": 9.447,
+"first": true
+},
+{
+"text": "تستعمل",
+"start": 9.447,
+"end": 10.067,
+"first": false
+},
+{
+"text": "Trivy",
+"start": 10.067,
+"end": 10.35,
+"first": false
+},
+{
+"text": "Trivy",
+"start": 10.35,
+"end": 10.818,
+"first": true
+},
+{
+"text": "أداة",
+"start": 10.818,
+"end": 11.301,
+"first": false
+},
+{
+"text": "مفتوحة",
+"start": 11.301,
+"end": 11.641,
+"first": true
+},
+{
+"text": "المصدر",
+"start": 11.641,
+"end": 12.181,
+"first": false
+},
+{
+"text": "راح",
+"start": 12.181,
+"end": 12.344,
+"first": true
+},
+{
+"text": "تفحص",
+"start": 12.344,
+"end": 12.664,
+"first": false
+},
+{
+"text": "لك",
+"start": 12.664,
+"end": 12.844,
+"first": false
+},
+{
+"text": "الحاويات",
+"start": 12.844,
+"end": 13.464,
+"first": true
+},
+{
+"text": "ملف",
+"start": 13.464,
+"end": 13.784,
+"first": true
+},
+{
+"text": "الإعدادات",
+"start": 13.784,
+"end": 14.384,
+"first": false
+},
+{
+"text": "وأيضاً",
+"start": 14.384,
+"end": 14.744,
+"first": true
+},
+{
+"text": "الكود",
+"start": 14.744,
+"end": 15.164,
+"first": false
+},
+{
+"text": "عندك",
+"start": 15.164,
+"end": 15.784,
+"first": false
+},
+{
+"text": "لما",
+"start": 15.784,
+"end": 15.952,
+"first": true
+},
+{
+"text": "تروح",
+"start": 15.952,
+"end": 16.292,
+"first": false
+},
+{
+"text": "تربط",
+"start": 16.292,
+"end": 16.612,
+"first": false
+},
+{
+"text": "Trivy",
+"start": 16.612,
+"end": 17.012,
+"first": true
+},
+{
+"text": "مع",
+"start": 17.012,
+"end": 17.132,
+"first": false
+},
+{
+"text": "GitHub",
+"start": 17.132,
+"end": 17.492,
+"first": true
+},
+{
+"text": "Actions",
+"start": 17.492,
+"end": 18.112,
+"first": false
+},
+{
+"text": "راح",
+"start": 18.112,
+"end": 18.52,
+"first": true
+},
+{
+"text": "تصير",
+"start": 18.52,
+"end": 18.92,
+"first": false
+},
+{
+"text": "تفحص",
+"start": 18.92,
+"end": 19.28,
+"first": false
+},
+{
+"text": "لك",
+"start": 19.28,
+"end": 19.46,
+"first": false
+},
+{
+"text": "حتى",
+"start": 19.46,
+"end": 19.6,
+"first": true
+},
+{
+"text": "إصدارات",
+"start": 19.6,
+"end": 19.94,
+"first": false
+},
+{
+"text": "المكتبات",
+"start": 19.94,
+"end": 20.44,
+"first": false
+},
+{
+"text": "وأيضاً",
+"start": 20.44,
+"end": 20.983,
+"first": true
+},
+{
+"text": "لو",
+"start": 20.983,
+"end": 21.163,
+"first": false
+},
+{
+"text": "ربطناها",
+"start": 21.163,
+"end": 21.723,
+"first": false
+},
+{
+"text": "مع",
+"start": 21.723,
+"end": 21.883,
+"first": true
+},
+{
+"text": "Sentry",
+"start": 21.883,
+"end": 22.443,
+"first": false
+},
+{
+"text": "راح",
+"start": 22.811,
+"end": 22.761,
+"first": true
+},
+{
+"text": "تصير",
+"start": 22.921,
+"end": 23.221,
+"first": false
+},
+{
+"text": "ترسل",
+"start": 23.221,
+"end": 23.641,
+"first": false
+},
+{
+"text": "لك",
+"start": 23.641,
+"end": 23.821,
+"first": true
+},
+{
+"text": "تنبيهات",
+"start": 23.821,
+"end": 24.361,
+"first": false
+},
+{
+"text": "كل",
+"start": 24.361,
+"end": 24.661,
+"first": true
+},
+{
+"text": "يوم",
+"start": 24.661,
+"end": 25.201,
+"first": false
+},
+{
+"text": "بإصدار",
+"start": 25.201,
+"end": 25.649,
+"first": true
+},
+{
+"text": "المكتبات",
+"start": 25.649,
+"end": 26.209,
+"first": false
+},
+{
+"text": "والثغرات",
+"start": 26.209,
+"end": 26.829,
+"first": true
+},
+{
+"text": "الموجودة",
+"start": 26.829,
+"end": 27.329,
+"first": false
+},
+{
+"text": "فيها",
+"start": 27.329,
+"end": 27.609,
+"first": false
+},
+{
+"text": "وراح",
+"start": 27.609,
+"end": 28.049,
+"first": true
+},
+{
+"text": "أيضاً",
+"start": 28.049,
+"end": 28.509,
+"first": false
+},
+{
+"text": "تعطيك",
+"start": 28.509,
+"end": 29.022,
+"first": false
+},
+{
+"text": "اقتراح",
+"start": 29.022,
+"end": 29.54,
+"first": true
+},
+{
+"text": "إنها",
+"start": 29.54,
+"end": 29.78,
+"first": true
+},
+{
+"text": "تعدّل",
+"start": 29.78,
+"end": 30.38,
+"first": false
+},
+{
+"text": "إصدار",
+"start": 30.38,
+"end": 30.828,
+"first": true
+},
+{
+"text": "المكتبات",
+"start": 30.828,
+"end": 31.328,
+"first": false
+},
+{
+"text": "ويعطيكم",
+"start": 31.328,
+"end": 31.636,
+"first": true
+},
+{
+"text": "العافية",
+"start": 31.636,
+"end": 31.886,
+"first": false
+}
+]

@@ -1,0 +1,65 @@
+{
+  "music": null,
+  "musicVolume": 0.25,
+  "clips": [
+    {
+      "src": "demo/1.mp4",
+      "seconds": 3,
+      "text": "أول مونتاج لي",
+      "textStyle": "slam",
+      "cards": [
+        {
+          "card": "impact-shake",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "src": "demo/2.mp4",
+      "seconds": 3,
+      "text": "انتقالات احترافية",
+      "transition": "WhipPan",
+      "transitionSeconds": 0.5,
+      "textStyle": "blur-slide",
+      "cards": [
+        {
+          "card": "cinema-bars",
+          "at": 0.6,
+          "seconds": 1.5
+        }
+      ]
+    },
+    {
+      "src": "demo/3.mp4",
+      "seconds": 3,
+      "text": "تابعني للمزيد",
+      "transition": "FilmBurn",
+      "transitionSeconds": 0.8,
+      "textStyle": "marker",
+      "cards": [
+        {
+          "card": "slow-push",
+          "at": 0,
+          "seconds": 3
+        }
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "src": "sfx/impact.wav",
+      "at": 0.2,
+      "volume": 0.6
+    },
+    {
+      "src": "sfx/whoosh-fast.wav",
+      "at": 2.55,
+      "volume": 0.5
+    },
+    {
+      "src": "sfx/whoosh-long.wav",
+      "at": 4.6,
+      "volume": 0.4
+    }
+  ]
+}

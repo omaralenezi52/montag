@@ -1,0 +1,566 @@
+[
+{
+"text": "السلام",
+"start": 0.15,
+"end": 0.35,
+"first": true
+},
+{
+"text": "عليكم",
+"start": 0.35,
+"end": 0.79,
+"first": false
+},
+{
+"text": "أنا",
+"start": 0.79,
+"end": 1.25,
+"first": true
+},
+{
+"text": "عمر",
+"start": 1.25,
+"end": 1.57,
+"first": false
+},
+{
+"text": "طبعاً",
+"start": 1.57,
+"end": 1.98,
+"first": true
+},
+{
+"text": "الأتمتة",
+"start": 1.98,
+"end": 2.4,
+"first": false
+},
+{
+"text": "العادية",
+"start": 2.4,
+"end": 2.84,
+"first": false
+},
+{
+"text": "الآن",
+"start": 2.84,
+"end": 3.2,
+"first": true
+},
+{
+"text": "ماتت",
+"start": 3.2,
+"end": 3.94,
+"first": false
+},
+{
+"text": "سالفة",
+"start": 3.94,
+"end": 4.5,
+"first": true
+},
+{
+"text": "إنك",
+"start": 4.5,
+"end": 4.76,
+"first": false
+},
+{
+"text": "تمسك",
+"start": 4.76,
+"end": 5.22,
+"first": false
+},
+{
+"text": "كل",
+"start": 5.22,
+"end": 5.42,
+"first": true
+},
+{
+"text": "node",
+"start": 5.42,
+"end": 5.68,
+"first": false
+},
+{
+"text": "بـn8n",
+"start": 5.68,
+"end": 6.48,
+"first": true
+},
+{
+"text": "أو",
+"start": 6.48,
+"end": 6.84,
+"first": false
+},
+{
+"text": "make.com",
+"start": 6.84,
+"end": 7.82,
+"first": false
+},
+{
+"text": "وتحاول",
+"start": 7.82,
+"end": 8.32,
+"first": true
+},
+{
+"text": "تربطها",
+"start": 8.32,
+"end": 8.72,
+"first": false
+},
+{
+"text": "بالـnode",
+"start": 8.72,
+"end": 9.0,
+"first": true
+},
+{
+"text": "الثانية",
+"start": 9.0,
+"end": 9.52,
+"first": false
+},
+{
+"text": "هذا",
+"start": 9.52,
+"end": 9.78,
+"first": true
+},
+{
+"text": "اختفى",
+"start": 9.78,
+"end": 10.28,
+"first": false
+},
+{
+"text": "الحين",
+"start": 10.28,
+"end": 11.26,
+"first": true
+},
+{
+"text": "الوكيل",
+"start": 11.26,
+"end": 11.84,
+"first": false
+},
+{
+"text": "يقرأ",
+"start": 11.84,
+"end": 12.12,
+"first": true
+},
+{
+"text": "الخطر",
+"start": 12.12,
+"end": 12.46,
+"first": false
+},
+{
+"text": "ويصلّحها",
+"start": 12.46,
+"end": 12.96,
+"first": true
+},
+{
+"text": "بنفسه",
+"start": 12.96,
+"end": 13.46,
+"first": false
+},
+{
+"text": "بدون",
+"start": 13.46,
+"end": 13.72,
+"first": true
+},
+{
+"text": "ما",
+"start": 13.72,
+"end": 13.84,
+"first": false
+},
+{
+"text": "تكتب",
+"start": 13.84,
+"end": 14.14,
+"first": false
+},
+{
+"text": "كود",
+"start": 14.14,
+"end": 14.42,
+"first": true
+},
+{
+"text": "ربط",
+"start": 14.42,
+"end": 14.68,
+"first": false
+},
+{
+"text": "معقّد",
+"start": 14.68,
+"end": 15.08,
+"first": false
+},
+{
+"text": "يوصلك",
+"start": 15.08,
+"end": 15.8,
+"first": true
+},
+{
+"text": "خطأ",
+"start": 15.8,
+"end": 16.12,
+"first": false
+},
+{
+"text": "سيرفر",
+"start": 16.12,
+"end": 16.56,
+"first": false
+},
+{
+"text": "من",
+"start": 16.56,
+"end": 16.7,
+"first": true
+},
+{
+"text": "Sentry",
+"start": 16.7,
+"end": 17.4,
+"first": false
+},
+{
+"text": "تعديل",
+"start": 17.65,
+"end": 18.11,
+"first": true
+},
+{
+"text": "على",
+"start": 18.11,
+"end": 18.19,
+"first": false
+},
+{
+"text": "GitHub",
+"start": 18.19,
+"end": 18.49,
+"first": false
+},
+{
+"text": "أو",
+"start": 18.49,
+"end": 18.91,
+"first": true
+},
+{
+"text": "محاولة",
+"start": 18.91,
+"end": 19.39,
+"first": false
+},
+{
+"text": "وصول",
+"start": 19.39,
+"end": 19.67,
+"first": false
+},
+{
+"text": "لمسارات",
+"start": 19.67,
+"end": 20.13,
+"first": true
+},
+{
+"text": "حساسة",
+"start": 20.13,
+"end": 20.71,
+"first": false
+},
+{
+"text": "طبعاً",
+"start": 20.71,
+"end": 21.19,
+"first": true
+},
+{
+"text": "الوكيل",
+"start": 21.19,
+"end": 21.69,
+"first": false
+},
+{
+"text": "داخل",
+"start": 21.69,
+"end": 21.97,
+"first": true
+},
+{
+"text": "n8n",
+"start": 21.97,
+"end": 22.53,
+"first": false
+},
+{
+"text": "حنا",
+"start": 22.53,
+"end": 22.79,
+"first": true
+},
+{
+"text": "نربطه",
+"start": 22.79,
+"end": 23.27,
+"first": false
+},
+{
+"text": "MCP",
+"start": 23.27,
+"end": 23.85,
+"first": false
+},
+{
+"text": "عشان",
+"start": 23.85,
+"end": 24.99,
+"first": true
+},
+{
+"text": "يقرأ",
+"start": 24.99,
+"end": 25.31,
+"first": false
+},
+{
+"text": "الـlogs",
+"start": 25.31,
+"end": 25.59,
+"first": false
+},
+{
+"text": "للسيرفر",
+"start": 25.59,
+"end": 26.13,
+"first": true
+},
+{
+"text": "يربطها",
+"start": 26.13,
+"end": 26.73,
+"first": true
+},
+{
+"text": "بأنواع",
+"start": 26.73,
+"end": 27.11,
+"first": false
+},
+{
+"text": "الثغرات",
+"start": 27.11,
+"end": 27.61,
+"first": true
+},
+{
+"text": "والاختراقات",
+"start": 27.61,
+"end": 28.43,
+"first": false
+},
+{
+"text": "ويفتح",
+"start": 28.43,
+"end": 28.95,
+"first": true
+},
+{
+"text": "لك",
+"start": 28.95,
+"end": 29.11,
+"first": false
+},
+{
+"text": "أيضاً",
+"start": 29.11,
+"end": 29.39,
+"first": false
+},
+{
+"text": "الملف",
+"start": 29.39,
+"end": 29.71,
+"first": true
+},
+{
+"text": "المصاب",
+"start": 29.71,
+"end": 30.21,
+"first": false
+},
+{
+"text": "ويفحص",
+"start": 30.21,
+"end": 30.83,
+"first": true
+},
+{
+"text": "لك",
+"start": 30.83,
+"end": 31.05,
+"first": false
+},
+{
+"text": "الـdiff",
+"start": 31.05,
+"end": 31.47,
+"first": false
+},
+{
+"text": "ليكشف",
+"start": 31.47,
+"end": 31.93,
+"first": true
+},
+{
+"text": "تسريب",
+"start": 31.93,
+"end": 32.33,
+"first": false
+},
+{
+"text": "المفاتيح",
+"start": 32.33,
+"end": 32.75,
+"first": false
+},
+{
+"text": "أو",
+"start": 32.75,
+"end": 32.91,
+"first": true
+},
+{
+"text": "كسر",
+"start": 32.91,
+"end": 33.15,
+"first": false
+},
+{
+"text": "الصلاحيات",
+"start": 33.15,
+"end": 33.67,
+"first": false
+},
+{
+"text": "ويفتح",
+"start": 33.67,
+"end": 34.55,
+"first": true
+},
+{
+"text": "لك",
+"start": 34.55,
+"end": 34.75,
+"first": false
+},
+{
+"text": "أيضاً",
+"start": 34.75,
+"end": 35.09,
+"first": false
+},
+{
+"text": "Pull Request",
+"start": 35.09,
+"end": 35.73,
+"first": true
+},
+{
+"text": "جاهز",
+"start": 35.73,
+"end": 36.81,
+"first": false
+},
+{
+"text": "يشرح",
+"start": 36.81,
+"end": 37.41,
+"first": true
+},
+{
+"text": "المشكلة",
+"start": 37.41,
+"end": 37.87,
+"first": false
+},
+{
+"text": "ويعرض",
+"start": 37.87,
+"end": 38.45,
+"first": true
+},
+{
+"text": "لك",
+"start": 38.45,
+"end": 38.67,
+"first": false
+},
+{
+"text": "الكود",
+"start": 38.67,
+"end": 39.09,
+"first": true
+},
+{
+"text": "المصلّح",
+"start": 39.09,
+"end": 39.93,
+"first": false
+},
+{
+"text": "وكل",
+"start": 39.93,
+"end": 40.37,
+"first": true
+},
+{
+"text": "هذا",
+"start": 40.37,
+"end": 40.65,
+"first": false
+},
+{
+"text": "بالنهاية",
+"start": 40.65,
+"end": 41.77,
+"first": false
+},
+{
+"text": "يتم",
+"start": 41.77,
+"end": 42.09,
+"first": true
+},
+{
+"text": "بموافقتك",
+"start": 42.09,
+"end": 42.89,
+"first": false
+},
+{
+"text": "أنت",
+"start": 42.89,
+"end": 43.23,
+"first": true
+}
+]
