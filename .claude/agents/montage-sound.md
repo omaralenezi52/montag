@@ -8,6 +8,8 @@ tools: Read, Write, Edit, Glob, Grep, Bash
 
 اقرأ `STANDARD.md` (القسم 9) وملفات `projects/<name>/`: `storyboard.md` و`motion.md` و`montage.json`.
 
+في المشروع المعتمد (فيه `prompt.md`) ما فيه `montage.json`: ابنِ المكس بسكربت `projects/<name>/score.py` مثل `projects/wire/score.py`، واكتب `public/<slug>/mix.wav`، ثم ارندر الـComposition حق المشروع. لا تعيد نفس لحن فيديو سابق.
+
 ## العمل
 
 1. عندك مكتبة مؤثرات جاهزة في `public/sfx`، وفي `sfx.json` مكان الضربة (`hit`) لكل ملف. والصوت المناسب لكل بطاقة في `cards/INDEX.md`. للموسيقى استخدم الموجود في `public/` و`input/` فقط.

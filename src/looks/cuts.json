@@ -1,0 +1,14 @@
+[
+  { "at": 0 },
+  { "at": 1.5, "cut": "ImpactFrames", "d": 0.5 },
+  { "at": 2.9, "cut": "OutlineTear", "d": 0.7 },
+  { "at": 4.5, "cut": "ReededGlass", "d": 0.7 },
+  { "at": 6.1, "cut": "Nightfall", "d": 0.8 },
+  { "at": 7.9, "cut": "ScreenPrintWipe", "d": 0.7 },
+  { "at": 9.5, "cut": "LedWall", "d": 0.7 },
+  { "at": 11.1, "cut": "SmokeDissolve", "d": 0.8 },
+  { "at": 12.5, "cut": "PuzzleCube", "d": 0.8 },
+  { "at": 14.1, "cut": "Crumple", "d": 0.7 },
+  { "at": 15.7, "cut": "Quicksilver", "d": 0.8 },
+  { "at": 17.4, "cut": "Blueprint", "d": 0.8 }
+]

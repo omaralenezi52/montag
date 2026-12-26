@@ -9,13 +9,22 @@ input/*
 !input/README.md
 references/*
 !references/README.md
-public/trivy/cam-*.mp4
+public/**/cam-*
 public/**/vo.wav
 public/**/*.cuts.json
 public/**/mix.wav
 
 # نواتج تنعاد بالرندر
 output/
+public/*/cuts/
 projects/**/*.mp4
 projects/**/*.wav
+projects/**/work/**/*.png
+projects/**/work/**/*.log
 projects/agent/work/bed.py
+
+# نماذج الذكاء والبيئات المحلية
+tools/models/
+tools/.venv*/
+library/remotion/
+library/film-styles/

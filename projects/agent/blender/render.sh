@@ -1,6 +1,6 @@
 set -e
 B="${BLENDER:-/c/Program Files/Blender Foundation/Blender 5.3/blender.exe}"
-O="$1"; mkdir -p "$O"
+mkdir -p "$1"; O="$(cygpath -m "$(realpath "$1")" 2>/dev/null || realpath "$1")"  # Blender يحتاج مسار كامل
 for s in corridor graph core idle; do
   "$B" -b --factory-startup --python-exit-code 1 -P projects/agent/blender/scenes.py -- $s "$O" all 100 > "$O/$s.log" 2>&1
   start=1; [ $s = idle ] && start=151

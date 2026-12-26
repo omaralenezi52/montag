@@ -1,0 +1,11 @@
+{
+  "look": "backslash-press",
+  "mode": "light",
+  "medium": ["print", "type"],
+  "palette": ["#f0bf9f", "#17131f", "#1d34d8"],
+  "fonts": ["NotoNaskhArabic", "MarkaziText"],
+  "opening": "page-split-by-slash",
+  "transition": "SlashSplit",
+  "symbol": "الشرطة المايلة",
+  "brand": { "locked": [] }
+}

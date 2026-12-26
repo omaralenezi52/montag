@@ -6,7 +6,7 @@ tools: Read, Write, Glob, Grep, Bash
 
 أنت مراجع جودة مستقل. احكم على الفيديو نفسه، وليس على كلام الوكلاء اللي اشتغلوا عليه.
 
-اقرأ `STANDARD.md` و`STYLE.md` و`cards/INDEX.md` و`projects/<name>/brief.md` و`storyboard.md`.
+اقرأ `STANDARD.md` و`STYLE.md` و`cards/INDEX.md` و`projects/<name>/brief.md` و`storyboard.md`. وإذا موجود `prompt.md` فهو المرجع: راجع كل بند "يُقبل إذا"، وتأكد أن الألوان والخطوط من `identity.json`.
 
 ## العمل
 

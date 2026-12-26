@@ -1,0 +1,11 @@
+{
+  "look": "rubbed-ledger",
+  "mode": "light",
+  "medium": ["print", "object"],
+  "palette": ["#cfe3d3", "#10241b", "#cf1280"],
+  "fonts": ["Alyamama", "ReadexPro"],
+  "opening": "eraser-slip",
+  "transition": "Flutter",
+  "symbol": "ممحاة سودا",
+  "brand": { "locked": [] }
+}

@@ -11,9 +11,21 @@ export type FrameStore = {
   subscribe: (listener: () => void) => () => void;
 };
 
-const createRenderer = (canvas: HTMLCanvasElement, name: string) => {
+export const createStore = (): FrameStore => {
+  const shots = new Map<number, Parameters<FrameStore['push']>[1]>();
+  const listeners = new Set<() => void>();
+  return {
+    push: (i, shot) => { shots.set(i, shot); listeners.forEach((l) => l()); },
+    get: (i) => shots.get(i),
+    subscribe: (l) => { listeners.add(l); return () => { listeners.delete(l); }; },
+  };
+};
+
+export type Params = Record<string, number | number[] | boolean>;
+export const createRenderer = (canvas: HTMLCanvasElement, name: string, params: Params = {}) => {
   const t = transitions.find((x) => x.name.toLowerCase() === name.toLowerCase());
   if (!t) throw new Error(`Unknown gl-transition: ${name}`);
+  for (const k of Object.keys(params)) if (!(k in t.params)) throw new Error(`${t.name}: unknown param "${k}". Available: ${Object.keys(t.params).join(', ') || 'none'}`);
   const gl = canvas.getContext('webgl', { preserveDrawingBuffer: true });
   if (!gl) throw new Error('WebGL is not available');
   const { width, height } = canvas;
@@ -45,7 +57,8 @@ void main(){ gl_FragColor=transition(uv); }`));
 
   const loc = (n: string) => gl.getUniformLocation(program, n);
   gl.uniform1f(loc('ratio'), width / height);
-  for (const [key, { type, default: value }] of Object.entries(t.params)) {
+  for (const [key, { type, default: initial }] of Object.entries(t.params)) {
+    const value = params[key] ?? initial;
     if (value === undefined) continue;
     const v = Array.isArray(value) ? value : [Number(value)];
     if (type.startsWith('mat')) {
@@ -96,8 +109,8 @@ void main(){ gl_FragColor=transition(uv); }`));
   };
 };
 
-export const GlTransition = ({ name, store, a, b, start, duration }: {
-  name: string; store: FrameStore; a: number; b: number; start: number; duration: number;
+export const GlTransition = ({ name, params, store, a, b, start, duration }: {
+  name: string; params?: Params; store: FrameStore; a: number; b: number; start: number; duration: number;
 }) => {
   const frame = useCurrentFrame();
   const { width, height } = useVideoConfig();
@@ -111,9 +124,9 @@ export const GlTransition = ({ name, store, a, b, start, duration }: {
     canvas.height = height;
     canvas.style.cssText = 'width:100%;height:100%';
     host.current!.appendChild(canvas);
-    renderer.current = createRenderer(canvas, name);
+    renderer.current = createRenderer(canvas, name, params);
     return () => { renderer.current?.dispose(); renderer.current = null; canvas.remove(); };
-  }, [name, width, height]);
+  }, [name, JSON.stringify(params), width, height]);
 
   const draw = useCallback(() => {
     const from = store.get(a), to = store.get(b);

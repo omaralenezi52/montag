@@ -23,6 +23,23 @@ python -m pip install -r requirements.txt
 python -c "from faster_whisper import WhisperModel; WhisperModel('large-v3', device='cpu', compute_type='int8')"
 ```
 
+## العزل (`npm run matte`)
+
+بيئة منفصلة عشان ما تتعارض مع مكتبة التفريغ. ويندوز فقط، وأي كرت شاشة يدعم DirectX 12:
+
+```bash
+python -m venv tools/.venv-matte
+tools/.venv-matte/Scripts/python -m pip install onnxruntime-directml==1.24.4 opencv-python-headless numpy
+```
+
+النموذج (219 ميجا) ينزل لحاله أول مرة.
+
+## مكتبة المهارات
+
+```bash
+npm run library
+```
+
 ## ويندوز
 
 قبل أي سكربت بايثون يطبع عربي:

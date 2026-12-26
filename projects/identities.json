@@ -1,0 +1,5 @@
+[
+  { "id": "S001", "slug": "agent", "look": "dark-neon-ui", "mode": "dark", "medium": ["ui", "3d"], "palette": ["#020306", "#3dffb0", "#ff4257"], "fonts": ["Cairo", "JetBrainsMono"], "opening": "word-slam", "transition": "hard-cut", "symbol": "نافذة كود" },
+  { "id": "S002", "slug": "trivy", "look": "dark-neon-camera", "mode": "dark", "medium": ["camera", "ui", "3d"], "palette": ["#020306", "#3dffb0", "#ff4257"], "fonts": ["Cairo", "JetBrainsMono"], "opening": "talking-head", "transition": "neon-lens", "symbol": "شبكة مكعبات" },
+  { "id": "S003", "slug": "wire", "look": "dark-cyber-lab", "mode": "dark", "medium": ["camera", "ui", "3d"], "palette": ["#020306", "#2fd0ff", "#ff4257"], "fonts": ["Cairo", "JetBrainsMono"], "opening": "talking-head", "transition": "defocus-blur", "symbol": "طوفان حزم" }
+]

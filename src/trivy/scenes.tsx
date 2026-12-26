@@ -5,34 +5,34 @@ import { hasMedia } from '../lib/media';
 
 const FPS = 30;
 const AMBER = '#ffb454';
-export const Plate = ({ src, from, to, filter }: { src: string; from: number; to: number; filter?: string }) => (
+export const Plate = ({ src, from, to, filter, dir = 'trivy' }: { src: string; from: number; to: number; filter?: string; dir?: string }) => (
   <Sequence from={Math.round(from * FPS)} durationInFrames={Math.round((to - from) * FPS) + 1}>
-    <OffthreadVideo muted src={staticFile(`trivy/${src}.mp4`)} style={{ width: '100%', height: '100%', objectFit: 'cover', filter }} />
+    <OffthreadVideo muted src={staticFile(`${dir}/${src}.mp4`)} style={{ width: '100%', height: '100%', objectFit: 'cover', filter }} />
   </Sequence>
 );
-const row = { display: 'flex', justifyContent: 'space-between', alignItems: 'center' } as const;
-const Stage = ({ children, rx = 4, ry = 0, y = 0, s = 1, o = 1 }: { children: ReactNode; rx?: number; ry?: number; y?: number; s?: number; o?: number }) => (
+export const row = { display: 'flex', justifyContent: 'space-between', alignItems: 'center' } as const;
+export const Stage = ({ children, rx = 4, ry = 0, y = 0, s = 1, o = 1 }: { children: ReactNode; rx?: number; ry?: number; y?: number; s?: number; o?: number }) => (
   <AbsoluteFill style={{ perspective: 1600, opacity: o }}>
     <AbsoluteFill style={{ transformOrigin: '50% 700px', transform: `translateY(${y}px) rotateX(${rx}deg) rotateY(${ry}deg) scale(${s})` }}>{children}</AbsoluteFill>
   </AbsoluteFill>
 );
-const Severity = ({ level }: { level: 'CRITICAL' | 'HIGH' | 'MEDIUM' }) => {
+export const Severity = ({ level }: { level: 'CRITICAL' | 'HIGH' | 'MEDIUM' }) => {
   const c = level === 'CRITICAL' ? RED : level === 'HIGH' ? '#ff7a3d' : AMBER;
   return <span style={{ padding: '5px 16px', borderRadius: 12, fontSize: 25, fontWeight: 700, color: c, backgroundColor: `${c}22`, boxShadow: `inset 0 0 0 2px ${c}88` }}>{level}</span>;
 };
 
 // الانتقالية: الصورة تتحول نيون، ثم الكاميرا تغوص داخل عدسة النظارة. p من 0 إلى 1
-const Lens = ({ cam, at, scan, p, x, y, base, world }: { cam: string; at: number; scan: number; p: number; x: number; y: number; base: number; world: ReactNode }) => {
+export const Lens = ({ cam, at, scan, p, x, y, base, world, dir = 'trivy', ring = [MINT, RED, '#3d8bff'] }: { dir?: string; ring?: string[]; cam: string; at: number; scan: number; p: number; x: number; y: number; base: number; world: ReactNode }) => {
   const z = Math.exp(p * Math.log(32)), r = 44 * z * Math.min(1, p * 5);
   const clip = { width: '100%', height: '100%', objectFit: 'cover' } as const;
   const from = Math.round(at * FPS);
   return (
     <AbsoluteFill style={{ backgroundColor: 'black' }}>
       <AbsoluteFill style={{ transform: `scale(${base * z})`, transformOrigin: `${x}px ${y}px`, filter: p > 0.02 ? `blur(${Math.min(5, (p * 7) / Math.sqrt(z))}px)` : undefined }}>
-        <Sequence from={from}>{hasMedia(`trivy/${cam}.mp4`) ? <OffthreadVideo muted src={staticFile(`trivy/${cam}.mp4`)} style={clip} /> : <Backdrop level={0.3} />}</Sequence>
+        <Sequence from={from}>{hasMedia(`${dir}/${cam}.mp4`) ? <OffthreadVideo muted src={staticFile(`${dir}/${cam}.mp4`)} style={clip} /> : <Backdrop level={0.3} />}</Sequence>
         {scan > 0 ? (
           <AbsoluteFill style={{ clipPath: `inset(0 0 ${100 - scan * 100}% 0)`, backgroundColor: 'rgba(0,4,6,.86)' }}>
-            <Sequence from={from}>{hasMedia(`trivy/${cam}-neon.mp4`) ? <OffthreadVideo muted src={staticFile(`trivy/${cam}-neon.mp4`)} style={clip} /> : <Backdrop level={0.6} />}</Sequence>
+            <Sequence from={from}>{hasMedia(`${dir}/${cam}-neon.mp4`) ? <OffthreadVideo muted src={staticFile(`${dir}/${cam}-neon.mp4`)} style={clip} /> : <Backdrop level={0.6} />}</Sequence>
           </AbsoluteFill>
         ) : null}
       </AbsoluteFill>
@@ -42,7 +42,7 @@ const Lens = ({ cam, at, scan, p, x, y, base, world }: { cam: string; at: number
           <AbsoluteFill style={{ clipPath: `circle(${r}px at ${x}px ${y}px)` }}>
             <AbsoluteFill style={{ transform: `scale(${mix(2.1, 1, p)})`, transformOrigin: `${x}px ${y}px` }}>{world}</AbsoluteFill>
           </AbsoluteFill>
-          {[[0, 'white', 5], [-14, MINT, 14], [16, RED, 7], [30, '#3d8bff', 6]].map(([d, c, w]) => (
+          {[[0, 'white', 5], [-14, ring[0], 14], [16, ring[1], 7], [30, ring[2], 6]].map(([d, c, w]) => (
             <div key={c as string} style={{ position: 'absolute', left: x - r - Number(d), top: y - r - Number(d), width: 2 * (r + Number(d)), height: 2 * (r + Number(d)), boxSizing: 'border-box', borderRadius: '50%', border: `${Number(w) * (0.5 + p)}px solid ${c}`, opacity: 0.8 * Math.min(1, p * 6) * (1 - p * 0.5), filter: `blur(${c === 'white' ? 1 : 5}px)`, mixBlendMode: 'screen' }} />
           ))}
         </>

@@ -14,6 +14,7 @@ p.add_argument('video')
 p.add_argument('montage')
 p.add_argument('--lang', default='ar')
 p.add_argument('--model', default='large-v3')
+p.add_argument('--prompt', help='ملف نص فيه الكلام المكتوب. يساعد النموذج في الأسماء التقنية والإنجليزي')
 a = p.parse_args()
 montage = Path(a.montage)
 data = json.loads(montage.read_text(encoding='utf-8')) if montage.exists() else {}
@@ -34,7 +35,8 @@ def transcribe(device, compute):
         model = WhisperModel(a.model, device=device, compute_type=compute, local_files_only=True)
     except LocalEntryNotFoundError:
         sys.exit(f'Whisper model "{a.model}" is not downloaded yet. See docs/SETUP.md')
-    segments, _ = model.transcribe(audio, language=a.lang, word_timestamps=True, vad_filter=True, condition_on_previous_text=False)
+    segments, _ = model.transcribe(audio, language=a.lang, word_timestamps=True, vad_filter=True, condition_on_previous_text=False,
+                                   initial_prompt=Path(a.prompt).read_text(encoding='utf-8')[:800] if a.prompt else None)
     return [w for s in segments for w in s.words]
 
 

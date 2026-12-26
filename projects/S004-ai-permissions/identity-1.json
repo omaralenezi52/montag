@@ -1,0 +1,11 @@
+{
+  "look": "reach-field",
+  "mode": "light",
+  "medium": ["type", "ui"],
+  "palette": ["#ffd84a", "#16130f", "#f25242"],
+  "fonts": ["Kufam", "Vazirmatn"],
+  "opening": "giant-countdown",
+  "transition": "BlockCover",
+  "symbol": "عداد ضخم فوق مسار صغير",
+  "brand": { "locked": [] }
+}

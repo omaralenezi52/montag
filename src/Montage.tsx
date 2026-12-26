@@ -1,6 +1,6 @@
 import { useRef } from 'react';
 import { AbsoluteFill, Audio, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
-import { GlTransition, type FrameStore } from './lib/GlTransition';
+import { createStore, GlTransition, type FrameStore } from './lib/GlTransition';
 import { CARDS, cameraAt, isRetimed, sourceFrame, type Card } from './lib/cards';
 import { CardOverlays } from './lib/CardOverlays';
 import { Captions, type Word } from './lib/Captions';
@@ -78,16 +78,6 @@ const ClipVideo = ({ clip, from, fadeIn, fadeOut, duration, store, index }: {
       <CardOverlays cards={cards} />
     </AbsoluteFill>
   );
-};
-
-const createStore = (): FrameStore => {
-  const shots = new Map<number, Parameters<FrameStore['push']>[1]>();
-  const listeners = new Set<() => void>();
-  return {
-    push: (i, shot) => { shots.set(i, shot); listeners.forEach((l) => l()); },
-    get: (i) => shots.get(i),
-    subscribe: (l) => { listeners.add(l); return () => { listeners.delete(l); }; },
-  };
 };
 
 export const Montage = ({ clips, music, musicVolume, sfx = [], captions = [] }: MontageProps) => {

@@ -1,0 +1,992 @@
+[
+{
+"text": "السلام",
+"start": 0.0,
+"end": 0.2,
+"first": true
+},
+{
+"text": "عليكم",
+"start": 0.2,
+"end": 0.62,
+"first": false
+},
+{
+"text": "أنا",
+"start": 0.62,
+"end": 0.94,
+"first": true
+},
+{
+"text": "عمر",
+"start": 0.94,
+"end": 1.22,
+"first": false
+},
+{
+"text": "أكبر",
+"start": 1.22,
+"end": 1.648,
+"first": true
+},
+{
+"text": "غلطة",
+"start": 1.648,
+"end": 1.948,
+"first": false
+},
+{
+"text": "أشوفها",
+"start": 1.948,
+"end": 2.388,
+"first": false
+},
+{
+"text": "لما",
+"start": 2.388,
+"end": 2.588,
+"first": true
+},
+{
+"text": "الناس",
+"start": 2.588,
+"end": 2.868,
+"first": false
+},
+{
+"text": "تحاول",
+"start": 2.868,
+"end": 3.288,
+"first": false
+},
+{
+"text": "تربط",
+"start": 3.288,
+"end": 3.628,
+"first": false
+},
+{
+"text": "Claude",
+"start": 3.628,
+"end": 3.848,
+"first": false
+},
+{
+"text": "بـWireshark",
+"start": 3.848,
+"end": 4.648,
+"first": false
+},
+{
+"text": "إنهم",
+"start": 4.648,
+"end": 5.148,
+"first": true
+},
+{
+"text": "يرمون",
+"start": 5.148,
+"end": 5.428,
+"first": false
+},
+{
+"text": "ملفات",
+"start": 5.428,
+"end": 5.848,
+"first": false
+},
+{
+"text": "الـpcap",
+"start": 5.848,
+"end": 6.348,
+"first": false
+},
+{
+"text": "كاملة",
+"start": 6.348,
+"end": 6.908,
+"first": false
+},
+{
+"text": "على",
+"start": 6.908,
+"end": 7.028,
+"first": false
+},
+{
+"text": "الموديل",
+"start": 7.028,
+"end": 7.468,
+"first": false
+},
+{
+"text": "طبعاً",
+"start": 7.468,
+"end": 7.791,
+"first": true
+},
+{
+"text": "كذا",
+"start": 7.791,
+"end": 7.931,
+"first": false
+},
+{
+"text": "نهائياً",
+"start": 7.931,
+"end": 8.391,
+"first": false
+},
+{
+"text": "ما",
+"start": 8.391,
+"end": 8.511,
+"first": false
+},
+{
+"text": "ينفع",
+"start": 8.511,
+"end": 8.891,
+"first": false
+},
+{
+"text": "الـContext Window",
+"start": 8.891,
+"end": 9.971,
+"first": true
+},
+{
+"text": "راح",
+"start": 9.971,
+"end": 10.469,
+"first": false
+},
+{
+"text": "يهلوس",
+"start": 10.469,
+"end": 10.809,
+"first": false
+},
+{
+"text": "بثواني",
+"start": 10.809,
+"end": 11.529,
+"first": false
+},
+{
+"text": "طبعاً",
+"start": 11.529,
+"end": 11.989,
+"first": true
+},
+{
+"text": "عشان",
+"start": 11.989,
+"end": 12.129,
+"first": false
+},
+{
+"text": "أضبطها",
+"start": 12.129,
+"end": 12.549,
+"first": false
+},
+{
+"text": "صح",
+"start": 12.549,
+"end": 12.909,
+"first": false
+},
+{
+"text": "الفكرة",
+"start": 12.909,
+"end": 13.389,
+"first": true
+},
+{
+"text": "إني",
+"start": 13.389,
+"end": 13.609,
+"first": false
+},
+{
+"text": "بنيت",
+"start": 13.609,
+"end": 13.909,
+"first": false
+},
+{
+"text": "MCP Server",
+"start": 13.909,
+"end": 14.609,
+"first": false
+},
+{
+"text": "بسيط",
+"start": 14.609,
+"end": 15.109,
+"first": false
+},
+{
+"text": "بالـPython",
+"start": 15.109,
+"end": 15.669,
+"first": false
+},
+{
+"text": "يشتغل",
+"start": 15.669,
+"end": 16.329,
+"first": true
+},
+{
+"text": "كـWrapper",
+"start": 16.329,
+"end": 16.909,
+"first": false
+},
+{
+"text": "فوق",
+"start": 16.909,
+"end": 17.469,
+"first": false
+},
+{
+"text": "الـNmap",
+"start": 17.469,
+"end": 17.829,
+"first": false
+},
+{
+"text": "و",
+"start": 17.829,
+"end": 18.009,
+"first": false
+},
+{
+"text": "الـTshark",
+"start": 18.009,
+"end": 18.409,
+"first": false
+},
+{
+"text": "بس",
+"start": 18.409,
+"end": 18.807,
+"first": true
+},
+{
+"text": "الـTrick",
+"start": 18.807,
+"end": 19.227,
+"first": false
+},
+{
+"text": "كله",
+"start": 19.227,
+"end": 19.655,
+"first": false
+},
+{
+"text": "في",
+"start": 19.655,
+"end": 19.775,
+"first": false
+},
+{
+"text": "الفلترة",
+"start": 19.775,
+"end": 20.155,
+"first": false
+},
+{
+"text": "قبل",
+"start": 20.155,
+"end": 20.535,
+"first": true
+},
+{
+"text": "ما",
+"start": 20.535,
+"end": 20.615,
+"first": false
+},
+{
+"text": "يطلع",
+"start": 20.615,
+"end": 20.895,
+"first": false
+},
+{
+"text": "الـOutput",
+"start": 20.895,
+"end": 21.495,
+"first": false
+},
+{
+"text": "لـClaude",
+"start": 21.495,
+"end": 22.048,
+"first": false
+},
+{
+"text": "طبعاً",
+"start": 22.048,
+"end": 22.548,
+"first": true
+},
+{
+"text": "أولاً",
+"start": 22.548,
+"end": 22.968,
+"first": false
+},
+{
+"text": "Nmap",
+"start": 22.968,
+"end": 23.468,
+"first": false
+},
+{
+"text": "أخلي",
+"start": 23.468,
+"end": 24.008,
+"first": true
+},
+{
+"text": "الموديل",
+"start": 24.008,
+"end": 24.388,
+"first": false
+},
+{
+"text": "يستدعيه",
+"start": 24.388,
+"end": 24.828,
+"first": false
+},
+{
+"text": "بفلاقز",
+"start": 24.828,
+"end": 25.511,
+"first": false
+},
+{
+"text": "محددة",
+"start": 25.511,
+"end": 26.071,
+"first": false
+},
+{
+"text": "مثل",
+"start": 26.071,
+"end": 26.371,
+"first": true
+},
+{
+"text": "-sV",
+"start": 26.371,
+"end": 26.871,
+"first": false
+},
+{
+"text": "عشان",
+"start": 26.871,
+"end": 27.531,
+"first": true
+},
+{
+"text": "يطلع",
+"start": 27.531,
+"end": 27.871,
+"first": false
+},
+{
+"text": "Service Versions",
+"start": 27.871,
+"end": 28.751,
+"first": false
+},
+{
+"text": "ويربطها",
+"start": 28.751,
+"end": 29.151,
+"first": false
+},
+{
+"text": "بالـOpen Ports",
+"start": 29.151,
+"end": 29.991,
+"first": false
+},
+{
+"text": "مو",
+"start": 29.991,
+"end": 30.291,
+"first": true
+},
+{
+"text": "بس",
+"start": 30.291,
+"end": 30.511,
+"first": false
+},
+{
+"text": "لستة",
+"start": 30.511,
+"end": 30.771,
+"first": false
+},
+{
+"text": "IPs",
+"start": 30.771,
+"end": 31.431,
+"first": false
+},
+{
+"text": "طبعاً",
+"start": 31.431,
+"end": 32.051,
+"first": true
+},
+{
+"text": "الثانية",
+"start": 32.051,
+"end": 32.551,
+"first": false
+},
+{
+"text": "Tshark",
+"start": 32.551,
+"end": 33.491,
+"first": false
+},
+{
+"text": "بدل",
+"start": 33.491,
+"end": 33.891,
+"first": true
+},
+{
+"text": "ما",
+"start": 33.891,
+"end": 34.011,
+"first": false
+},
+{
+"text": "يرجع",
+"start": 34.011,
+"end": 34.391,
+"first": false
+},
+{
+"text": "سطور",
+"start": 34.391,
+"end": 34.711,
+"first": false
+},
+{
+"text": "خام",
+"start": 34.711,
+"end": 35.011,
+"first": false
+},
+{
+"text": "ما",
+"start": 35.011,
+"end": 35.171,
+"first": false
+},
+{
+"text": "لها",
+"start": 35.171,
+"end": 35.311,
+"first": false
+},
+{
+"text": "نهاية",
+"start": 35.311,
+"end": 35.811,
+"first": false
+},
+{
+"text": "مررت",
+"start": 35.811,
+"end": 36.391,
+"first": true
+},
+{
+"text": "له",
+"start": 36.391,
+"end": 36.431,
+"first": false
+},
+{
+"text": "BPF Filter",
+"start": 36.431,
+"end": 37.311,
+"first": false
+},
+{
+"text": "وحددت",
+"start": 37.311,
+"end": 37.751,
+"first": true
+},
+{
+"text": "له",
+"start": 37.751,
+"end": 37.871,
+"first": false
+},
+{
+"text": "المخرجات",
+"start": 37.871,
+"end": 38.371,
+"first": false
+},
+{
+"text": "بـJSON",
+"start": 38.371,
+"end": 38.891,
+"first": false
+},
+{
+"text": "أو",
+"start": 38.891,
+"end": 39.011,
+"first": false
+},
+{
+"text": "حقول",
+"start": 39.011,
+"end": 39.291,
+"first": false
+},
+{
+"text": "معينة",
+"start": 39.291,
+"end": 39.851,
+"first": false
+},
+{
+"text": "مثل",
+"start": 39.851,
+"end": 40.251,
+"first": true
+},
+{
+"text": "-T fields",
+"start": 40.251,
+"end": 41.011,
+"first": false
+},
+{
+"text": "زي",
+"start": 41.011,
+"end": 41.491,
+"first": true
+},
+{
+"text": "الـSource",
+"start": 41.491,
+"end": 41.711,
+"first": false
+},
+{
+"text": "وDest IP",
+"start": 41.711,
+"end": 42.931,
+"first": false
+},
+{
+"text": "والبروتوكول",
+"start": 42.931,
+"end": 44.211,
+"first": true
+},
+{
+"text": "والـDNS Queries",
+"start": 44.211,
+"end": 45.364,
+"first": false
+},
+{
+"text": "كذا",
+"start": 45.364,
+"end": 45.924,
+"first": true
+},
+{
+"text": "عشان",
+"start": 45.924,
+"end": 46.124,
+"first": false
+},
+{
+"text": "أقلل",
+"start": 46.124,
+"end": 46.484,
+"first": false
+},
+{
+"text": "النويز",
+"start": 46.484,
+"end": 47.024,
+"first": false
+},
+{
+"text": "والتوكنز",
+"start": 47.024,
+"end": 47.524,
+"first": false
+},
+{
+"text": "بنسبة",
+"start": 47.524,
+"end": 47.924,
+"first": false
+},
+{
+"text": "كبيرة",
+"start": 47.924,
+"end": 48.264,
+"first": false
+},
+{
+"text": "ثالثاً",
+"start": 48.264,
+"end": 48.872,
+"first": true
+},
+{
+"text": "الصلاحيات",
+"start": 48.872,
+"end": 49.515,
+"first": false
+},
+{
+"text": "والأمان",
+"start": 49.515,
+"end": 50.035,
+"first": false
+},
+{
+"text": "السيرفر",
+"start": 50.035,
+"end": 50.755,
+"first": true
+},
+{
+"text": "عندي",
+"start": 50.755,
+"end": 51.155,
+"first": false
+},
+{
+"text": "يشتغل",
+"start": 51.155,
+"end": 51.875,
+"first": false
+},
+{
+"text": "Read-only",
+"start": 51.875,
+"end": 52.435,
+"first": false
+},
+{
+"text": "ومحصور",
+"start": 52.435,
+"end": 53.275,
+"first": true
+},
+{
+"text": "على",
+"start": 53.275,
+"end": 53.435,
+"first": false
+},
+{
+"text": "Subnet",
+"start": 53.435,
+"end": 53.955,
+"first": false
+},
+{
+"text": "معين",
+"start": 53.955,
+"end": 54.613,
+"first": false
+},
+{
+"text": "أو",
+"start": 54.613,
+"end": 54.793,
+"first": true
+},
+{
+"text": "ملفات",
+"start": 54.793,
+"end": 55.253,
+"first": false
+},
+{
+"text": "pcap",
+"start": 55.253,
+"end": 55.633,
+"first": false
+},
+{
+"text": "جاهزة",
+"start": 55.633,
+"end": 56.133,
+"first": false
+},
+{
+"text": "لأن",
+"start": 56.133,
+"end": 56.473,
+"first": true
+},
+{
+"text": "آخر",
+"start": 56.473,
+"end": 56.733,
+"first": false
+},
+{
+"text": "شي",
+"start": 56.733,
+"end": 56.853,
+"first": false
+},
+{
+"text": "تبيه",
+"start": 56.853,
+"end": 57.193,
+"first": false
+},
+{
+"text": "تعطي",
+"start": 57.193,
+"end": 57.593,
+"first": true
+},
+{
+"text": "الـLLM",
+"start": 57.593,
+"end": 58.093,
+"first": false
+},
+{
+"text": "صلاحية",
+"start": 58.093,
+"end": 58.573,
+"first": false
+},
+{
+"text": "Shell",
+"start": 58.573,
+"end": 58.813,
+"first": false
+},
+{
+"text": "مفتوحة",
+"start": 58.813,
+"end": 59.273,
+"first": true
+},
+{
+"text": "على",
+"start": 59.273,
+"end": 59.373,
+"first": false
+},
+{
+"text": "شبكتك",
+"start": 59.373,
+"end": 59.953,
+"first": false
+},
+{
+"text": "النتيجة؟",
+"start": 60.086,
+"end": 60.711,
+"first": true
+},
+{
+"text": "أنا",
+"start": 60.711,
+"end": 61.051,
+"first": false
+},
+{
+"text": "أسأل",
+"start": 61.051,
+"end": 61.291,
+"first": false
+},
+{
+"text": "سؤال",
+"start": 61.291,
+"end": 61.611,
+"first": false
+},
+{
+"text": "محدد",
+"start": 61.611,
+"end": 62.171,
+"first": false
+},
+{
+"text": "وهو",
+"start": 62.171,
+"end": 62.591,
+"first": true
+},
+{
+"text": "يقرر",
+"start": 62.591,
+"end": 63.291,
+"first": false
+},
+{
+"text": "أي",
+"start": 63.291,
+"end": 63.611,
+"first": false
+},
+{
+"text": "Tool",
+"start": 63.611,
+"end": 63.871,
+"first": false
+},
+{
+"text": "ينادي",
+"start": 63.871,
+"end": 64.311,
+"first": false
+},
+{
+"text": "يقرأ",
+"start": 64.311,
+"end": 64.771,
+"first": true
+},
+{
+"text": "المخرجات",
+"start": 64.771,
+"end": 65.211,
+"first": false
+},
+{
+"text": "المنظمة",
+"start": 65.211,
+"end": 65.771,
+"first": false
+},
+{
+"text": "ويرتب لي",
+"start": 65.771,
+"end": 66.471,
+"first": true
+},
+{
+"text": "الـAnomalies",
+"start": 66.471,
+"end": 67.151,
+"first": false
+},
+{
+"text": "بناءً",
+"start": 67.151,
+"end": 67.711,
+"first": true
+},
+{
+"text": "على",
+"start": 67.711,
+"end": 67.871,
+"first": false
+},
+{
+"text": "أولوية",
+"start": 67.871,
+"end": 68.511,
+"first": false
+},
+{
+"text": "الخطر",
+"start": 68.511,
+"end": 69.229,
+"first": false
+},
+{
+"text": "طبعاً",
+"start": 69.229,
+"end": 69.502,
+"first": true
+},
+{
+"text": "كل",
+"start": 69.502,
+"end": 69.742,
+"first": false
+},
+{
+"text": "هذا",
+"start": 69.742,
+"end": 70.362,
+"first": false
+},
+{
+"text": "في",
+"start": 70.362,
+"end": 70.73,
+"first": false
+},
+{
+"text": "Lab",
+"start": 70.73,
+"end": 71.01,
+"first": false
+},
+{
+"text": "معزول",
+"start": 71.01,
+"end": 71.45,
+"first": false
+},
+{
+"text": "وعلى",
+"start": 71.45,
+"end": 71.918,
+"first": true
+},
+{
+"text": "شبكتي",
+"start": 71.918,
+"end": 72.398,
+"first": false
+},
+{
+"text": "الخاصة",
+"start": 72.398,
+"end": 73.198,
+"first": false
+},
+{
+"text": "ويعطيكم",
+"start": 73.198,
+"end": 73.718,
+"first": true
+},
+{
+"text": "العافية",
+"start": 73.718,
+"end": 74.138,
+"first": false
+}
+]
